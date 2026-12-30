@@ -1,0 +1,3 @@
+{"name":"izba","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},
+"dependencies":{"next":"^15.5.9","react":"^19.2.3","react-dom":"^19.2.3"},
+"devDependencies":{"typescript":"^5.7.0","@types/node":"^22","@types/react":"^19","@types/react-dom":"^19","tailwindcss":"^4.1.0","@tailwindcss/postcss":"^4.1.0"}}

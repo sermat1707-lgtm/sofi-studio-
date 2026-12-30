@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600;700&display=swap");
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-milk font-sans text-ink antialiased}
+h1,h2,h3{@apply font-display font-semibold text-plum}
+:focus-visible{outline:3px solid #C88A96;outline-offset:2px}
+@layer components{
+ .btn{@apply inline-flex min-h-12 items-center justify-center rounded-full bg-plum px-6 text-center font-semibold text-white hover:bg-ink}
+ .btn2{@apply inline-flex min-h-12 items-center justify-center rounded-full border border-plum px-6 text-center font-semibold text-plum hover:bg-white}
+ .card{@apply rounded-2xl border border-powder bg-white p-5}
+ .field{@apply min-h-12 w-full rounded-xl border border-powder bg-white px-4}
+ .chip{@apply min-h-11 rounded-full border border-powder bg-white px-4 text-sm font-semibold}
+ .on{@apply border-plum bg-plum text-white}
+ .wrap{@apply mx-auto max-w-5xl px-4 py-12}
+}
